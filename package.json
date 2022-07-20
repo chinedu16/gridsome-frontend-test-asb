@@ -2,7 +2,7 @@
   "name": "my-junior-frontend-task",
   "private": true,
   "scripts": {
-    "build": "gridsome build",
+    "build": "node init && gridsome build",
     "develop": "gridsome develop",
     "explore": "gridsome explore"
   },
